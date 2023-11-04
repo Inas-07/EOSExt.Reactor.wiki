@@ -1,4 +1,5 @@
 Copy-paste the following DB to your own TextDatblock to enable localization.
+And, assign an unused `"persistentID"` to them.
 
 IMPORTANT NOTE: Do NOT change `"name"` of the text DB!
 
