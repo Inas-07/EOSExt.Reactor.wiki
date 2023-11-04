@@ -1,3 +1,6 @@
+Template with detailed explanation.
+
+```
 {
   "MainLevelLayout": 0,
   "Definitions": [
@@ -73,3 +76,4 @@
     }
   ]
 }
+```
