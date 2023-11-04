@@ -39,6 +39,8 @@
           "TerminalZoneSelectionDatas": [
             [
               {
+                // Look at the terminal indexer:
+                // YES, putting password in other layer, dimension is possible.
                 "DimensionIndex": "Reality",
                 "LayerType": "MainLayer",
                 "LocalIndex": "Zone_0",
