@@ -1,4 +1,4 @@
-Template with detailed explanation.
+# Template with detailed explanation.
 
 ```
 {
