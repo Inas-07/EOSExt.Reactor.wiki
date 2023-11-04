@@ -9,6 +9,7 @@ Feature of this plugin:
 ## Reactor Startup customization
 - 2 additional verification types.
 - Put verification code(s) in other layer.
+- Predefined warden events. CHECK HERE ------>>>>>
 
 ## Reactor Shutdown setup
 - Setup reactor shutdown without WardenObjectiveDatablock
