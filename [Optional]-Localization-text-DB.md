@@ -404,6 +404,63 @@ IMPORTANT NOTE: Do __NOT__ change `"name"` of the text DB!
     "name": "InGame.WardenObjective_Reactor.Verification.InfiniteWave",
     "internalEnabled": true,
     "persistentID": 0
+  },
+  {
+    "SkipLocalization": false,
+    "English": "SECURITY VERIFICATION REQUIRED. USE COMMAND <color=orange>REACTOR_VERIFY</color> AND FIND CODE ON <color=orange>{0}</color>.",
+    "MaxCharacterLength": 0,
+    "Description": "{0} is terminal serial.",
+    "CharacterMetaData": 1,
+    "Mood": 0,
+    "French": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Italian": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "German": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Spanish": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Russian": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Portuguese_Brazil": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Polish": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Japanese": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Korean": {
+      "Translation": "",
+      "ShouldTranslate": false
+    },
+    "Chinese_Traditional": {
+      "Translation": "需要進行安全驗證。使用命令<color=orange>REACTOR_VERIFY</color>並在<color=orange>{0}</color>上找到驗證代碼。",
+      "ShouldTranslate": false
+    },
+    "Chinese_Simplified": {
+      "Translation": "需要进行安全验证。使用命令<color=orange>REACTOR_VERIFY</color>并在<color=orange>{0}</color>上找到验证代码。",
+      "ShouldTranslate": false
+    },
+    "ExportVersion": 1,
+    "ImportVersion": 1,
+    "name": "InGame.ExtraObjectiveSetup_ReactorShutdown.SecurityVerificationRequired",
+    "internalEnabled": true,
+    "persistentID": 0,
   }
 ]
 ```
