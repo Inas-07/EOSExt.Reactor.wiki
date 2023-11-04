@@ -9,7 +9,7 @@ Feature of this plugin:
 ## Reactor Startup customization
 - 2 additional verification types.
 - Put verification code(s) in other layer.
-- Predefined warden events. CHECK HERE ------>>>>>
+- Predefined warden events. (https://github.com/Inas-07/EOSExt.Reactor/wiki/Predefined-ReactorStartup-warden-event)
 
 ## Reactor Shutdown setup
 - Setup reactor shutdown without WardenObjectiveDatablock
