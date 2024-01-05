@@ -1,3 +1,6 @@
+These events are mostly used in my own rundown. 
+Turn to AWO if you are used to that, which turns out to be a decent option :) .
+
 ## Start up inactive reactor
 ```
 {
@@ -9,7 +12,7 @@
 ```
 
 ## Complete current reactor wave
-This could be used to complete Reactor wave with verification type "BY_WARDEN_EVENT"
+This could be used to complete Reactor wave with verification type "BY_WARDEN_EVENT".
 ```
 {
     "Trigger": 0,
