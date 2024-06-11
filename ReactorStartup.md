@@ -88,7 +88,11 @@
             "LayerType": "MainLayer",
             "LocalIndex": "Zone_0",
             "InstanceIndex": 0
-          }
+          },
+
+          # display custom verification HUD display text
+          "UseCustomVerifyText": false,
+          "VerifySequenceText": "HELLO WORLD" // text to display. Accept plain text or TextDB id.
         }
       ]
     }
